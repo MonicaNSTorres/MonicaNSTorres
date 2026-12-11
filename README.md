@@ -9,7 +9,7 @@ Tenho experiência no desenvolvimento **end-to-end**, desde interfaces modernas 
 Atuo principalmente com **Next.js, React, Node.js e bancos de dados relacionais**, desenvolvendo aplicações escaláveis voltadas para **automação de processos, análise de dados e soluções corporativas**.
 
 🎓 **Formação:**  
-Análise e Desenvolvimento de Sistemas — **FATEC São José dos Campos**
+Análise e Desenvolvimento de Sistemas - **FATEC São José dos Campos**
 
 💡 **Áreas de atuação**
 
@@ -75,15 +75,3 @@ Análise e Desenvolvimento de Sistemas — **FATEC São José dos Campos**
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MonicaNSTorres&theme=github_dark" />
 </p>
-
----
-
-💼 **Interesses profissionais**
-
-Atualmente busco oportunidades para trabalhar em projetos envolvendo:
-
-- plataformas SaaS
-- engenharia de dados
-- sistemas escaláveis
-- inteligência de dados
-- soluções web de alto impacto
